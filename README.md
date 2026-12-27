@@ -74,11 +74,20 @@
   </tr>
   <tr>
     <td align="center" width="130">
-      <img src="./Assets/smartfuturelogo.jpg" width="100" alt="Smart Future Campus" />
+      <img src="./Assets/c7d403a5-a660-4315-a3c5-e9c74768eca9.png" height="100" alt="Data Analyst (IHK)" />
     </td>
     <td>
       <b>Data Analyst (IHK)</b><br />
-      Weiterbildung bei Smart Future Campus, 02/2026 – 12/2026<br />
+      IHK Akademie München und Oberbayern, 10/2026
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="130">
+      <img src="./Assets/smartfuturelogo.jpg" width="100" alt="Smart Future Campus" />
+    </td>
+    <td>
+      <b>Weiterbildung zum Data Analyst</b><br />
+      Smart Future Campus, 02/2026 – 12/2026<br />
       SQL · Power BI · Python · Statistik · Machine Learning
     </td>
   </tr>
