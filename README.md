@@ -104,5 +104,5 @@
 
 ## 📫 Kontakt
 
-<a href="https://www.linkedin.com/in/philipp-merten-ba5059220"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:p.merten.dataanalyst@outlook.de"><img src="https://img.shields.io/badge/E--Mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-Mail" /></a>
+💼 **LinkedIn:** [linkedin.com/in/philipp-merten-ba5059220](https://www.linkedin.com/in/philipp-merten-ba5059220)<br />
+✉️ **E-Mail:** [p.merten.dataanalyst@outlook.de](mailto:p.merten.dataanalyst@outlook.de)
